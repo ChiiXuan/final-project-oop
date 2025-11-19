@@ -1,0 +1,6 @@
+username,password_hash,salt,weight,age,height,gender,created_at
+jamie,3iG2LkeQiWmc2U5TUctJGnr62zjebnKhVqbWTD/khsA=,bDLpSAz4llu/sOMaQ2XY8g==,45.0,21,163.0,Female,1756023625
+jason,engMyObWhKEwUgQg1mD8Jt1cKdFDTtHsyjGgUVe0A2w=,Hv8skYXmhQ9CLhcnm3pWNg==,70.0,25,170.0,Male,1756024691
+Dickson,nNbVfgJTw3bx8pERbfJM3G/XfJSa5rCPi6t6V6JklCg=,fFVDIJEmpVjr6Vf78A8w/Q==,80.0,24,180.0,Male,1756024728
+Rickson,BFV7gIGpKwIO4hqVv1gYnvaYWauLSN1FBW/3zPBzk8o=,RxqoQzUJTWyhFm1f9Qe3ww==,75.0,27,175.0,Male,1756024762
+xuan,REOsozCI0ggxojlNx1g/zcNcbIeUjXIH2wfYjk7ED7Q=,tCepfI2IdrbG8RUn5SLTQw==,80.0,22,185.0,Male,1756024793

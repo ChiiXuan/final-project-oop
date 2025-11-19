@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.effect.DropShadow?>
+
+<AnchorPane prefWidth="900.0" prefHeight="600.0"
+            xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="MealPlaning.controller.SignUpController"
+            style="-fx-background-image: url('/image/background.png');
+                   -fx-background-size: cover;
+                   -fx-background-position: center center;">
+
+   <children>
+      <StackPane AnchorPane.topAnchor="0" AnchorPane.rightAnchor="0"
+                 AnchorPane.bottomAnchor="0" AnchorPane.leftAnchor="0">
+
+         <!-- Card -->
+         <VBox alignment="TOP_CENTER" spacing="16"
+               maxWidth="520" prefWidth="520"
+               maxHeight="480" prefHeight="480">
+            <StackPane.margin>
+               <Insets top="56" right="32" bottom="56" left="32"/>
+            </StackPane.margin>
+
+            <padding><Insets top="24" right="28" bottom="24" left="28"/></padding>
+            <style>
+               -fx-background-color: rgba(255,255,255,0.80);
+               -fx-background-radius: 12;
+               -fx-border-color: rgba(0,0,0,0.15);
+               -fx-border-radius: 12;
+               -fx-border-width: 1;
+            </style>
+            <effect>
+               <DropShadow radius="14" offsetY="2" color="#00000033"/>
+            </effect>
+
+            <!-- Logo -->
+            <ImageView fitHeight="80" preserveRatio="true" pickOnBounds="true">
+               <image><Image url="@../image/logo.png"/></image>
+            </ImageView>
+
+            <!-- Form -->
+            <GridPane hgap="14" vgap="10" maxWidth="420">
+               <columnConstraints>
+                  <ColumnConstraints percentWidth="50"/>
+                  <ColumnConstraints percentWidth="50"/>
+               </columnConstraints>
+
+               <!-- Username (full width) -->
+               <Label text="Username" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                  <font><Font size="15"/></font>
+               </Label>
+               <TextField fx:id="usernameField" promptText="username"
+                          GridPane.columnIndex="0" GridPane.rowIndex="1" GridPane.columnSpan="2"/>
+
+               <!-- Password (full width) -->
+               <Label text="Password" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                  <font><Font size="15"/></font>
+               </Label>
+               <PasswordField fx:id="passwordField" promptText="password"
+                              GridPane.columnIndex="0" GridPane.rowIndex="3" GridPane.columnSpan="2"/>
+
+               <!-- Confirm Password (full width) -->
+               <Label text="Confirm Password" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                  <font><Font size="15"/></font>
+               </Label>
+               <PasswordField fx:id="confirmField" promptText="confirm password"
+                              GridPane.columnIndex="0" GridPane.rowIndex="5" GridPane.columnSpan="2"/>
+
+               <!-- Weight / Age -->
+               <Label text="Weight" GridPane.columnIndex="0" GridPane.rowIndex="6"/>
+               <Label text="Age"    GridPane.columnIndex="1" GridPane.rowIndex="6"/>
+
+               <TextField fx:id="weightField" promptText="Enter Weight"
+                          GridPane.columnIndex="0" GridPane.rowIndex="7"/>
+               <TextField fx:id="ageField" promptText="Enter Age"
+                          GridPane.columnIndex="1" GridPane.rowIndex="7"/>
+
+               <!-- Height / Gender -->
+               <Label text="Height" GridPane.columnIndex="0" GridPane.rowIndex="8"/>
+               <Label text="Gender" GridPane.columnIndex="1" GridPane.rowIndex="8"/>
+
+               <TextField fx:id="heightField" promptText="Enter Height"
+                          GridPane.columnIndex="0" GridPane.rowIndex="9"/>
+               <ComboBox fx:id="genderBox" promptText="Gender"
+                         GridPane.columnIndex="1" GridPane.rowIndex="9"/>
+            </GridPane>
+
+            <!-- Buttons row: Close (left) | Sign Up (right) -->
+            <HBox spacing="16" maxWidth="420">
+               <Button text="Close" minWidth="120" onAction="#onClose"/>
+               <Region HBox.hgrow="ALWAYS"/>
+               <Button text="Sign Up" minWidth="120" onAction="#onSignUp"/>
+            </HBox>
+         </VBox>
+      </StackPane>
+   </children>
+</AnchorPane>
